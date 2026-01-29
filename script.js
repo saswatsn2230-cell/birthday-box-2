@@ -1,0 +1,1 @@
+document.getElementById('openBtn').onclick=()=>{document.getElementById('bgm').play();};
